@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Конкурс «Первый снег» — Школьный творческий конкурс</title>
+  <meta name="description" content="Школьный конкурс плакатов "Первый снег" — для учащихся 5–11 классов. С 1 по 23 декабря. Правила, приём работ, контакты." />
+  <style>
+    :root{
+      --bg:#0f1724; /* deep navy */
+      --card:#0b1220;
+      --accent:#7dd3fc; /* sky */
+      --muted:#94a3b8;
+      --glass: rgba(255,255,255,0.04);
+      --radius:16px;
+      --max:1000px;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      background: linear-gradient(180deg,#071029 0%, #071021 60%, #061428 100%);
+      color:#e6eef8;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.5;
+      padding:40px 20px;
+      display:flex;
+      justify-content:center;
+      font-size:16px;
+    }
+    .wrap{width:100%;max-width:var(--max)}
+
+    header{
+      display:flex;align-items:center;justify-content:space-between;margin-bottom:22px;
+    }
+    .logo{
+      display:flex;gap:14px;align-items:center;
+    }
+    .badge{
+      width:64px;height:64px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#60a5fa);display:flex;align-items:center;justify-content:center;font-weight:700;color:#012a36;box-shadow:0 6px 24px rgba(0,0,0,0.5);
+    }
+    h1{font-size:28px;margin:0}
+    .subtitle{color:var(--muted);font-size:14px}
+
+    .hero{
+      background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border-radius:var(--radius);padding:22px;display:flex;gap:24px;align-items:center;backdrop-filter: blur(6px);box-shadow: 0 8px 30px rgba(2,6,23,0.6);
+    }
+    .hero .left{flex:1}
+    .hero .right{width:260px;min-width:200px}
+    .cta{display:inline-block;padding:10px 14px;border-radius:10px;background:linear-gradient(90deg,var(--accent),#60a5fa);color:#012a36;font-weight:600;text-decoration:none}
+
+    main{margin-top:18px;display:grid;grid-template-columns:1fr 360px;gap:18px;align-items:start}
+    .card{background:var(--card);border-radius:14px;padding:16px;box-shadow: 0 6px 24px rgba(2,6,23,0.6)}
+    .section-title{font-weight:700;margin-bottom:8px}
+
+    .grid-list{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+    ul.rules{padding-left:18px;margin:0}
+    .meta{color:var(--muted);font-size:14px}
+
+    aside .card{position:sticky;top:24px}
+    .pill{display:inline-block;padding:6px 10px;border-radius:999px;background:var(--glass);color:var(--muted);font-weight:600;font-size:13px}
+
+    .footer{margin-top:22px;text-align:center;color:var(--muted);font-size:13px}
+
+    /* responsive */
+    @media(max-width:900px){
+      main{grid-template-columns:1fr}
+      .hero{flex-direction:column;align-items:flex-start}
+      .hero .right{width:100%}
+    }
+
+    /* printable tweaks */
+    @media print{
+      body{background:white;color:#000;padding:0}
+      .hero, .card{box-shadow:none;background:transparent}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">
+        <div class="badge">❄️</div>
+        <div>
+          <h1>Конкурс «Первый снег»</h1>
+          <div class="subtitle">Школьный творческий конкурс плакатов — 5–11 классы • 1–23 декабря</div>
+        </div>
+      </div>
+      <div style="text-align:right">
+        <div class="pill">Сроки: 1 — 23 декабря</div>
+        <div style="height:6px"></div>
+        <a class="cta" href="#how-to-submit">Подать работу</a>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="left">
+        <p style="margin:0 0 8px 0;color:var(--muted)">Покажи своё новогоднее настроение и выиграй призы — нарисуй плакат на тему зимы и праздника.</p>
+        <div style="display:flex;gap:10px;flex-wrap:wrap">
+          <div class="card" style="padding:12px;min-width:200px">
+            <div class="section-title">Кто может участвовать</div>
+<div class="meta">Ученики <strong>5–11 классов</strong>. Одна работа от участника.</div>
+          </div>
+
+          <div class="card" style="padding:12px;min-width:200px">
+            <div class="section-title">Тема</div>
+            <div class="meta">Новогодняя тематика: зимние пейзажи, семейные традиции, символы праздника и т.д.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="right">
+        <div class="card">
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <div>
+              <div class="section-title">Ключевые даты</div>
+              <div class="meta">Старт: <strong>1 декабря</strong><br>Сдача работ: <strong>23 декабря (включительно)</strong></div>
+            </div>
+            <div style="text-align:right">
+              <div style="font-weight:700;font-size:20px">🎨</div>
+              <div style="color:var(--muted);font-size:12px">Поделись творчеством</div>
+            </div>
+          </div>
+          <div style="height:10px"></div>
+          <a class="cta" href="#rules">Узнать правила</a>
+        </div>
+      </div>
+    </section>
+
+    <main>
+      <div>
+        <article class="card">
+          <h2 class="section-title">О конкурсе</h2>
+          <p>Конкурс «Первый снег» проводится нашей школой для учащихся 5–11 классов. Участники создают плакаты на новогоднюю тематику и сдают их организаторам до указанной даты. Цель конкурса — развить творческие способности, художественный вкус и подарить школе праздничное оформление.</p>
+
+          <hr style="opacity:0.06;margin:14px 0">
+
+          <h3 class="section-title">Требования к работам</h3>
+          <ul class="rules">
+            <li>Формат: <strong>A3 или A2</strong> (ориентация — по желанию).</li>
+            <li>Техника: любая (гуашь, акварель, карандаши, фломастеры, смешанная техника).</li>
+            <li>Работа должна быть выполнена самостоятельно.</li>
+            <li>На обороте обязательные данные: <em>ФИО, класс, название работы</em>.</li>
+            <li>Каждый участник может подать не более одной работы.</li>
+          </ul>
+
+          <h3 class="section-title">Критерии оценки</h3>
+          <ol style="padding-left:18px;margin:0">
+            <li>Соответствие теме</li>
+            <li>Оригинальность идеи</li>
+            <li>Композиция и аккуратность</li>
+            <li>Передача настроения и атмосферы</li>
+            <li>Творческий подход</li>
+          </ol>
+
+          <h3 class="section-title" id="how-to-submit">Как подать работу</h3>
+          <p>Готовый плакат нужно передать <strong>классному руководителю</strong> или ответственному организатору конкурса до <strong>23 декабря (включительно)</strong>. На обороте укажите ФИО, класс и название работы. Плакаты, сданные после 23 декабря, к конкурсу не допускаются.</p>
+
+          <h3 class="section-title">Награждение</h3>
+          <p>Лучшие работы будут отмечены грамотами и призами. Все отличившиеся работы будут выставлены на школьной выставке «Первый снег». Дата и формат награждения будут объявлены дополнительно после завершения приёма работ.</p>
+
+          <hr style="opacity:0.06;margin:14px 0">
+
+          <h3 class="section-title">Рекомендации педагогам и организаторам</h3>
+          <div class="grid-list" style="margin-top:8px">
+            <div style="background:var(--glass);padding:10px;border-radius:10px">
+              <strong>Проследить</strong>
+              <div class="meta">чтобы на обороте была вся информация</div>
+            </div>
+            <div style="background:var(--glass);padding:10px;border-radius:10px">
+              <strong>Промаркировать</strong>
+              <div class="meta">работы по классам при приёме</div>
+            </div>
+          </div>
+
+        </article>
+
+        <div class="card" style="margin-top:12px">
+          <h3 class="section-title">Шаблон для анонса (короткий)</h3>
+          <p class="meta" style="margin:0">«Первый снег» — творческий конкурс плакатов для 5–11 классов. С 1 по 23 декабря. Формат A3/A2. Передать работу классному руководителю.</p>
+        </div>
+
+      </div>
+<aside>
+        <div class="card">
+          <h3 class="section-title" id="rules">Правила — кратко</h3>
+          <p class="meta">Участие: 5–11 классы • 1 работа с участника • Формат A3/A2 • Сдача до 23 декабря</p>
+          <div style="height:10px"></div>
+          <a style="display:inline-block;padding:10px 12px;border-radius:10px;background:transparent;border:1px solid rgba(255,255,255,0.06);text-decoration:none;color:var(--accent);font-weight:700" href="#how-to-submit">Инструкция по сдаче</a>
+        </div>
+
+        <div class="card" style="margin-top:12px">
+          <h3 class="section-title">Контакты организаторов</h3>
+          <p class="meta" style="margin:0 0 8px 0">Если есть вопросы — обратитесь к классному руководителю или к организатору конкурса.</p>
+          <p style="margin:0;font-size:14px">Организатор: <strong>Иванова О.В.</strong><br>Эл. почта: <a href="mailto:organizer@example.com" style="color:var(--accent);text-decoration:none">organizer@example.com</a></p>
+        </div>
+
+        <div class="card" style="margin-top:12px">
+          <h3 class="section-title">Полезные документы</h3>
+          <ul style="margin:0;padding-left:18px">
+            <li class="meta">Бланк подписки работ — у организатора</li>
+            <li class="meta">Правила конкурса — этот сайт</li>
+          </ul>
+        </div>
+
+      </aside>
+    </main>
+
+    <div class="footer">
+      © «Первый снег» — Школьный творческий конкурс • Все права организаторов
+    </div>
+  </div>
+</body>
+</html>
